@@ -48,7 +48,7 @@ int main() {
     }
 
     for (size_t i = 0; i < train_count; i++) {
-        printf("%f      %f\n", train[i][0], (w+b)*train[i][0]);
+        printf("%f      %f\n", train[i][0], w*train[i][0] + b);
     }
 
     return 0;
